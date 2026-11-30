@@ -24,7 +24,7 @@
         <PackageReference Include="CK.DB.User.UserPassword.Reset" Version="31.0.0-0.uc.4.ci.140" />
         <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.4.ci.133" />
         <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.4.ci.151" />
-        <PackageReference Include="CK.Globalization.StObj" Version="3.0.0-0.uc.4.ci.113" />
+        <PackageReference Include="CK.Globalization.Abstractions" Version="3.0.0-0.uc.4.ci.113" />
     </ItemGroup>
 
 
