@@ -21,7 +21,6 @@ namespace CK.UserManagement.UserInvitation;
 /// </para>
 /// </summary>
 [PartyFeatureOption( "UserInvitation", TypeActivation.Required )]
-[Configuration<UserInvitationOptionConfiguration>]
 [Requires<MailSenderFeatureDriver>]
 public sealed class UserInvitationOption : IPartyComponentOption<LocalAuthCenterFeatureDriver>
 {
