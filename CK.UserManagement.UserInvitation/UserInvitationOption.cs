@@ -6,8 +6,8 @@ using CK.Mailer;
 namespace CK.UserManagement.UserInvitation;
 
 /// <summary>
-/// The "UserInvitation" option of the AuthCenter: the invitations of the users of an Authentication Center. Always enabled
-/// (the invitations have no off switch): its section configures it.
+/// The "UserInvitation" option of the AuthCenter: the invitations of the users of an Authentication Center. Opt-in: the
+/// configuration of the AuthCenter declares it (its section, or <c>"UserInvitation": true</c>).
 /// <code>
 /// "AuthCenter": {
 ///   "UserInvitation": {
@@ -17,10 +17,10 @@ namespace CK.UserManagement.UserInvitation;
 /// </code>
 /// Its configuration is <see cref="UserInvitationOptionConfiguration"/>: an invalid one is an error.
 /// <para>
-/// It requires the "MailSender" feature of the party (the invitation mails): the party can't turn it off.
+/// It requires the "MailSender" feature of the party (the invitation mails): declared, it is an error without it.
 /// </para>
 /// </summary>
-[PartyFeatureOption( "UserInvitation", TypeActivation.Required )]
+[PartyFeatureOption( "UserInvitation" )]
 [Requires<MailSenderFeatureDriver>]
 public sealed class UserInvitationOption : IPartyComponentOption<LocalAuthCenterFeatureDriver>
 {
