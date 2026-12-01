@@ -8,18 +8,18 @@
 
     <ItemGroup>
         <!-- Data access for the command handler. -->
-        <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc.4.ci.105" />
-        <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.0-0.uc.4.ci.44" />
+        <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc.4.ci.107" />
+        <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.0-0.uc.4.ci.46" />
 
         <!-- User banishment (sUserBannedSet/sUserBannedDestroy, transformed here). -->
-        <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.0-0.uc.4.ci.127" />
+        <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.0-0.uc.4.ci.128" />
 
         <!-- Workspace owns CK.tWorkspace, read by CK.fUserAdministrationCheck (the injected security check). -->
-        <PackageReference Include="CK.DB.Workspace" Version="18.0.0-0.uc.4.ci.128" />
+        <PackageReference Include="CK.DB.Workspace" Version="18.0.0-0.uc.4.ci.130" />
 
         <!-- Back-end localized messages. -->
-        <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.4.ci.151" />
-        <PackageReference Include="CK.Globalization.Abstractions" Version="3.0.0-0.uc.4.ci.113" />
+        <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.4.ci.153" />
+        <PackageReference Include="CK.Globalization.Abstractions" Version="4.0.0-0.uc.4.ci.5" />
     </ItemGroup>
 
     <ItemGroup>
