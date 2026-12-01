@@ -43,8 +43,7 @@ public sealed class UserInvitationOption : IPartyComponentOption<LocalAuthCenter
 /// <summary>
 /// The configuration of the <see cref="UserInvitationOption"/>.
 /// </summary>
-[ConfigurationModel]
-public sealed class UserInvitationOptionConfiguration
+public sealed class UserInvitationOptionConfiguration : IConfigurationModel
 {
     /// <summary>
     /// Gets the name of the sender of the invitation mails ("MailSender" of the party), its default sender when null.
