@@ -32,7 +32,7 @@
         <!-- The "UserInvitation" option of the AuthCenter (its sender). -->
         <PackageReference Include="CK.AppIdentity.AuthCenter.Local" Version="4.0.0-0.uc.4.ci.131" />
         <PackageReference Include="CK.Template.Fluid" Version="3.0.0-0.uc.4.ci.108" />
-        <PackageReference Include="CK.AppIdentity.Abstractions" Version="3.0.0-0.uc.4.ci.244" />
+        <PackageReference Include="CK.AppIdentity.Abstractions" Version="3.0.0-0.uc.4.ci.247" />
     </ItemGroup>
 
     <ItemGroup>

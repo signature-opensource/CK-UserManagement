@@ -19,7 +19,7 @@ public class MailBrandingTests
     static async Task<(ServiceProvider Services, ApplicationIdentityService Service)> StartAsync( Action<MutableConfigurationSection> configure,
                                                                                                   CancellationToken cancel )
     {
-        var c = ApplicationIdentityServiceConfiguration.Create( TestHelper.Monitor, c =>
+        var c = AppIdentityConfiguration.Create( TestHelper.Monitor, c =>
         {
             c["FullName"] = "Mails/$App";
             // Every deployment is strict: an unknown key or an unreadable value is an error.
@@ -46,11 +46,11 @@ public class MailBrandingTests
             c["Local:MailBranding:BrandName"] = "Mails";
             c["Local:MailBranding:LogoUrl"] = "/logos/mails.png";
             // A tenant domain.
-            c["Parties:0:FullName"] = "Acme/$Acme";
-            c["Parties:0:Local:MailBranding:BrandName"] = "Acme";
-            c["Parties:0:Local:MailBranding:HeaderBackgroundColor"] = "#ffffff";
+            c["Tenants:Acme:DomainName"] = "Acme";
+            c["Tenants:Acme:Local:MailBranding:BrandName"] = "Acme";
+            c["Tenants:Acme:Local:MailBranding:HeaderBackgroundColor"] = "#ffffff";
             // A remote: the feature is a local one, the remotes are ignored.
-            c["Parties:1:PartyName"] = "$Front";
+            c["Remotes:Front:PartyName"] = "$Front";
         }, cancel );
         await using( sp )
         {
@@ -75,7 +75,7 @@ public class MailBrandingTests
     [CancelAfter( 5000 )]
     public async Task a_party_that_does_not_declare_the_feature_has_the_default_branding_Async( CancellationToken cancel )
     {
-        var (sp, s) = await StartAsync( c => c["Parties:0:FullName"] = "Acme/$Acme", cancel );
+        var (sp, s) = await StartAsync( c => c["Tenants:Acme:DomainName"] = "Acme", cancel );
         await using( sp )
         {
             await s.InitializationTask.WaitAsync( cancel );

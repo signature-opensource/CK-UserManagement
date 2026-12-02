@@ -28,17 +28,17 @@ and `FooterEmail`. A party that doesn't declare the feature has these defaults: 
 logo, neutral colors and a blank footer) and a dark header band.
 
 ```jsonc
-"CK-AppIdentity": {
+"AppIdentity": {
   "FullName": "Acme/$Auth",
   // The same colors for every local party.
   "Defaults": { "MailBranding": { "PrimaryColor": "#009a9c", "PrimaryColorHover": "#007f81" } },
   "Local": {
     "MailBranding": { "BrandName": "Acme", "LogoUrl": "/logos/acme-white.png" }
   },
-  "Parties": [
+  "Tenants": {
     // A tenant domain with its own name and logo.
-    { "FullName": "Contoso/$Contoso", "Local": { "MailBranding": { "BrandName": "Contoso", "LogoUrl": "/logos/contoso.png" } } }
-  ]
+    "Contoso": { "DomainName": "Contoso", "Local": { "MailBranding": { "BrandName": "Contoso", "LogoUrl": "/logos/contoso.png" } } }
+  }
 }
 ```
 
