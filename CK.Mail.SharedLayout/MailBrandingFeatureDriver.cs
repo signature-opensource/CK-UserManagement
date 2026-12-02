@@ -13,7 +13,7 @@ namespace CK.Mail.SharedLayout;
 /// party (see <see cref="GetBranding(ILocalParty)"/>).
 /// </para>
 /// </summary>
-[PartyFeature( "MailBranding" )]
+[PartyFeature( "MailBranding", LocalOnly = true )]
 public sealed class MailBrandingFeatureDriver : ApplicationIdentityFeatureDriver<MailBrandingConfiguration>
 {
     static readonly MailBrandingConfiguration _defaults = new();

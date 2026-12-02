@@ -2,7 +2,7 @@
 
 The e-mails of an application share one layout: a header with the logo, the body, a footer with the company
 information. The layout is branded per local party: the root and each tenant domain send their mails with their own
-logo, colors and footer.
+logo, colors and footer ("MailBranding" is a feature of the local parties only, `LocalOnly = true`: a remote never has it).
 
 ## The layout
 
