@@ -3,6 +3,7 @@
     <File Path="nuget.config" />
   </Folder>
   <Folder Name="/Tests/">
+    <Project Path="Tests/CK.Mail.SharedLayout.Tests/CK.Mail.SharedLayout.Tests.csproj" />
     <Project Path="Tests/CK.UserManagement.Tests/CK.UserManagement.Tests.csproj" />
     <Project Path="Tests/CK.UserManagement.UserBanned.Tests/CK.UserManagement.UserBanned.Tests.csproj" />
     <Project Path="Tests/CK.UserManagement.UserInvitation.Tests/CK.UserManagement.UserInvitation.Tests.csproj" />

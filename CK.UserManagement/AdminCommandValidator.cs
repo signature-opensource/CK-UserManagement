@@ -12,12 +12,8 @@ namespace CK.UserManagement;
 /// (platform admins implicitly administer every workspace).
 /// </summary>
 /// <remarks>
-/// FIXME (incubation): when <c>CK.IO.Admin</c> is lifted to CK core
-/// this validator should travel with it, depending on a generic
-/// <c>IAdminContext</c> abstraction rather than ODLM's tables.
-/// The validator lives in <c>ODLM.OneBoard.App</c> during incubation
-/// for the same circular-reference reason as
-/// <see cref="WorkspaceCommandValidator"/>.
+/// FIXME: when <c>CK.IO.Admin</c> is lifted to CK core this validator should travel with it, depending on a generic
+/// <c>IAdminContext</c> abstraction rather than the user and workspace tables.
 /// </remarks>
 public class AdminCommandValidator : IAutoService
 {

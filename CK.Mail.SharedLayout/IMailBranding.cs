@@ -9,9 +9,9 @@ namespace CK.Mail.SharedLayout;
 /// layout as <c>{{ branding.* }}</c>.
 /// </summary>
 /// <remarks>
-/// All values are strings so operators can edit them via configuration
-/// without touching code. Empty values are acceptable — the layout
-/// degrades gracefully (no logo image, neutral colors, blank footer).
+/// The values are the ones of the <see cref="MailBrandingConfiguration"/> of the local party (see
+/// <see cref="MailBrandingFeatureDriver"/>). Empty values are acceptable: the layout degrades gracefully (no logo
+/// image, neutral colors, blank footer).
 /// </remarks>
 public interface IMailBranding : IPoco
 {

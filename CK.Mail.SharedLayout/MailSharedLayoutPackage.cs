@@ -1,29 +1,17 @@
 using CK.Template.Fluid;
 
-namespace Signature.Mail.Branding;
+namespace CK.Mail.SharedLayout;
 
 /// <summary>
-/// Declares this assembly as a contributor of Signature-branded Fluid mail
-/// chrome — the shared <c>_MailLayout.{fr,en}.liquid</c> template used by every
-/// outgoing user-facing email (header with logo, body slot, footer with
-/// company info).
+/// Declares this assembly as a contributor of Fluid templates: the shared layout of the e-mails
+/// (<c>_DefaultMailLayout.{fr,en}.liquid</c>: a header with the logo, the body, a footer with the company information).
 /// </summary>
 /// <remarks>
-/// <para>
-/// Ships only layout/partial templates — no bound IPoco models. This is the
-/// canonical reason for <see cref="FluidTemplatePackage"/>: a layout-only
-/// assembly has no <c>[FluidTemplate]</c>-decorated types to anchor discovery,
-/// so it declares itself explicitly here.
-/// </para>
-/// <para>
-/// Consumers (ODLM.OneBoard.App today — future: <c>CK.IO.User.UserPassword</c>'s
-/// Fluid-backed mailer impl, any other mail-sending host) reference this
-/// package via <c>&lt;ProjectReference&gt;</c> and get the shared layout
-/// automatically — body templates just call <c>{{ bodyHtml }}</c> through the
-/// catalog-resolved <c>_MailLayout</c> by name.
-/// </para>
+/// The assembly ships only layout templates, no bound Poco model: it has no <c>[FluidTemplate]</c> type that would
+/// anchor its discovery, so it declares itself (this is the reason of <see cref="FluidTemplatePackage"/>). A mailer
+/// renders its body, then the <c>_DefaultMailLayout</c> template by its name, with the body in <c>{{ bodyHtml }}</c>.
 /// </remarks>
 [FluidTemplatePackage]
-public sealed class SignatureMailBrandingPackage : FluidTemplatePackage
+public sealed class MailSharedLayoutPackage : FluidTemplatePackage
 {
 }

@@ -4,8 +4,7 @@ namespace CK.UserManagement;
 
 /// <summary>
 /// Small helpers to build the canonical <see cref="UserMessage"/> answers returned by the
-/// command handlers. Mirrors the convention used across the ODLM handlers so the messages
-/// stay consistent (a translatable <c>resName</c> + an English fallback text).
+/// command handlers, so the messages stay consistent (a translatable <c>resName</c> + an English fallback text).
 /// </summary>
 public static class UserMessageExtensions
 {

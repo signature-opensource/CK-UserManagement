@@ -1,3 +1,4 @@
+using CK.AppIdentity;
 using CK.Core;
 using System.IO;
 
@@ -10,18 +11,19 @@ namespace CK.Mail.SharedLayout;
 /// (bypasses client-side remote-image blocking in Outlook and friends).
 /// </summary>
 /// <remarks>
-/// The default implementation reads branding from
-/// <c>CK-AppIdentity:Local:MailBranding:*</c> and supplies no inline logo.
-/// Tenant packages (e.g. <c>SLog.Mail.Branding</c>) override this provider
-/// via <c>[ReplaceAutoService]</c> to ship a baked-in logo + brand defaults.
+/// The default implementation (<see cref="DefaultMailBrandingProvider"/>) gives the "MailBranding" feature of the
+/// local party (<see cref="MailBrandingFeatureDriver"/>) and supplies no inline logo. A product replaces this provider
+/// (<c>[ReplaceAutoService]</c>) to ship a built-in logo and its own branding.
 /// </remarks>
 public interface IMailBrandingProvider : ISingletonAutoService
 {
     /// <summary>
-    /// Gets the current branding snapshot. The default implementation
-    /// resolves once at construction from configuration.
+    /// Gets the branding of the mails of a local party (the root or a tenant domain: the current local party of the
+    /// mailer, see <see cref="CurrentLocalParty"/>).
     /// </summary>
-    IMailBranding GetBranding();
+    /// <param name="party">The local party that sends the mail.</param>
+    /// <returns>The branding.</returns>
+    IMailBranding GetBranding( ILocalParty party );
 
     /// <summary>
     /// Opens a readable stream on the logo binary for CID inline embedding.

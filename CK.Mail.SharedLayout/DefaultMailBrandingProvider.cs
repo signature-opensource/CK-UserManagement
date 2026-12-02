@@ -5,41 +5,42 @@ using System.IO;
 namespace CK.Mail.SharedLayout;
 
 /// <summary>
-/// Default <see cref="IMailBrandingProvider"/> — reads brand values from
-/// <c>CK-AppIdentity:Local:MailBranding:*</c> once at construction time and
-/// caches them into a single <see cref="IMailBranding"/> IPoco instance.
+/// Default <see cref="IMailBrandingProvider"/>: the branding of a local party is its "MailBranding" feature (see
+/// <see cref="MailBrandingFeatureDriver"/>), the defaults of <see cref="MailBrandingConfiguration"/> when it doesn't
+/// declare it. It has no inline logo.
 /// </summary>
-/// <remarks>
-/// Every field defaults to an empty string when the config key is absent.
-/// <c>HeaderBackgroundColor</c> defaults to <c>#1a1c20</c> (dark slate) so
-/// the layout doesn't render with an entirely transparent header band when
-/// no config is supplied.
-/// </remarks>
 public sealed class DefaultMailBrandingProvider : IMailBrandingProvider
 {
-    readonly IMailBranding _branding;
+    readonly PocoDirectory _pocoDirectory;
+    readonly MailBrandingFeatureDriver _driver;
 
     /// <summary>
-    /// Reads brand values from <c>CK-AppIdentity:Local:MailBranding:*</c>.
+    /// Initializes a new <see cref="DefaultMailBrandingProvider"/>.
     /// </summary>
-    public DefaultMailBrandingProvider( PocoDirectory pocoDirectory, IApplicationIdentityService appIdentity )
+    /// <param name="pocoDirectory">The Poco directory.</param>
+    /// <param name="driver">The "MailBranding" feature driver.</param>
+    public DefaultMailBrandingProvider( PocoDirectory pocoDirectory, MailBrandingFeatureDriver driver )
     {
-        var section = appIdentity.LocalConfiguration.Configuration.TryGetSection( "MailBranding" );
-        _branding = pocoDirectory.Create<IMailBranding>( b =>
-        {
-            b.LogoUrl = section?["LogoUrl"] ?? string.Empty;
-            b.BrandName = section?["BrandName"] ?? string.Empty;
-            b.PrimaryColor = section?["PrimaryColor"] ?? string.Empty;
-            b.PrimaryColorHover = section?["PrimaryColorHover"] ?? string.Empty;
-            b.HeaderBackgroundColor = section?["HeaderBackgroundColor"] ?? "#1a1c20";
-            b.FooterAddress = section?["FooterAddress"] ?? string.Empty;
-            b.FooterPhone = section?["FooterPhone"] ?? string.Empty;
-            b.FooterEmail = section?["FooterEmail"] ?? string.Empty;
-        } );
+        _pocoDirectory = pocoDirectory;
+        _driver = driver;
     }
 
     /// <inheritdoc />
-    public IMailBranding GetBranding() => _branding;
+    public IMailBranding GetBranding( ILocalParty party )
+    {
+        var c = _driver.GetBranding( party );
+        return _pocoDirectory.Create<IMailBranding>( b =>
+        {
+            b.LogoUrl = c.LogoUrl;
+            b.BrandName = c.BrandName;
+            b.PrimaryColor = c.PrimaryColor;
+            b.PrimaryColorHover = c.PrimaryColorHover;
+            b.HeaderBackgroundColor = c.HeaderBackgroundColor;
+            b.FooterAddress = c.FooterAddress;
+            b.FooterPhone = c.FooterPhone;
+            b.FooterEmail = c.FooterEmail;
+        } );
+    }
 
     /// <inheritdoc />
     public Stream? OpenLogo() => null;

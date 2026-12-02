@@ -1,6 +1,5 @@
-The shared layout of the e-mails: a Fluid template with a header, the body and a footer, branded
-by configuration.
+The shared layout of the e-mails: a Fluid template with a header, the body and a footer, branded by the opt-in "MailBranding" party feature of the local party that sends the mail.
 
-The `IMailBrandingProvider` supplies the `IMailBranding` values of the layout; the `DefaultMailBrandingProvider` reads
-them from the `CK-AppIdentity:Local:MailBranding` configuration section. `MailSharedLayoutPackage` declares the
-templates (`_DefaultMailLayout`).
+Main types: MailBrandingFeatureDriver, MailBrandingConfiguration, IMailBrandingProvider, DefaultMailBrandingProvider, IMailBranding and MailSharedLayoutPackage.
+
+See the [README](https://github.com/signature-opensource/CK-UserManagement/blob/stable/CK.Mail.SharedLayout/README.md).
