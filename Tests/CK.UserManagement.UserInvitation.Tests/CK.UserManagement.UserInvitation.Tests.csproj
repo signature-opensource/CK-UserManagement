@@ -19,7 +19,7 @@
     <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.4.ci.148" />
     <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.0-0.uc.4.ci.140" />
     <PackageReference Include="CK.DB.Actor.ActorEMail" Version="31.0.0-0.uc.4.ci.148" />
-    <PackageReference Include="CK.DB.UserInvitation" Version="3.0.0-0.uc.4.ci.159" />
+    <PackageReference Include="CK.DB.UserInvitation" Version="3.0.0" />
     <PackageReference Include="CK.DB.Workspace" Version="18.0.0-0.uc.4.ci.143" />
     <PackageReference Include="CK.DB.Zone" Version="31.0.0-0.uc.4.ci.174" />
     <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.4.ci.169" />

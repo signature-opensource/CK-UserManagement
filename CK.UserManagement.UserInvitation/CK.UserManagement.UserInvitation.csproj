@@ -12,7 +12,7 @@
         <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.0-0.uc.4.ci.57" />
 
         <!-- Invitation persistence + the standard CK.DB building blocks used by the service. -->
-        <PackageReference Include="CK.DB.UserInvitation" Version="3.0.0-0.uc.4.ci.159" />
+        <PackageReference Include="CK.DB.UserInvitation" Version="3.0.0" />
         <!-- The issuing party of an invitation: the full name of the caller party mapped to its PartyActor. -->
         <PackageReference Include="CK.DB.AppIdentity" Version="4.0.0-0.uc.4.ci.150" />
         <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.4.ci.148" />
