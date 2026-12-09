@@ -19,7 +19,7 @@
     <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.0-0.uc.8" />
     <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.0-0.uc.8" />
     <PackageReference Include="CK.DB.Actor.ActorEMail" Version="31.0.0-0.uc.8" />
-    <PackageReference Include="CK.DB.UserInvitation" Version="4.0.0-0.uc.3.ci.19" />
+    <PackageReference Include="CK.DB.UserInvitation" Version="4.0.0-0.uc.4" />
     <PackageReference Include="CK.DB.Workspace" Version="18.0.0-0.uc.8" />
     <PackageReference Include="CK.DB.Zone" Version="31.0.0-0.uc.8" />
     <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.8" />
@@ -32,7 +32,7 @@
     <!-- Engine-side assemblies required at setup time (Cris command model + Fluid mail templates). -->
     <PackageReference Include="CK.Cris.Engine" Version="3.0.0-0.uc.8" />
     <!-- The AuthCenter (the "UserInvitation" option): the engines of an AuthCenter application. -->
-    <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.0-0.uc.8.ci.179" />
+    <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.0-0.uc.9" />
     <PackageReference Include="CK.Template.Fluid.Engine" Version="3.0.0-0.uc.8" />
 
     <!-- Test harness. -->
