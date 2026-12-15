@@ -14,15 +14,15 @@
 
     <!-- Standard CK.DB building blocks the invitation service/queries depend on. -->
     <!-- Email-based login (specializes UserPasswordTable); brings CK.DB.User.UserPassword transitively. -->
-    <PackageReference Include="CK.DB.User.UserPassword.EMailLogin" Version="31.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.1-0.configurator.0.ci.4" />
-    <PackageReference Include="CK.DB.Actor.ActorEMail" Version="31.0.1-0.configurator.0.ci.6" />
-    <PackageReference Include="CK.DB.UserInvitation" Version="4.0.1-0.configurator.0.ci.4" />
-    <PackageReference Include="CK.DB.Workspace" Version="18.0.1-0.configurator.0.ci.4" />
-    <PackageReference Include="CK.DB.Zone" Version="31.0.1-0.configurator.0.ci.7" />
-    <PackageReference Include="CK.DB.Globalization" Version="3.0.1-0.configurator.0.ci.6" />
+    <PackageReference Include="CK.DB.User.UserPassword.EMailLogin" Version="31.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.User.NamedUser" Version="31.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.User.PreferredCulture" Version="3.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.User.UserBanned" Version="4.0.1-0.configurator.0.ci.5" />
+    <PackageReference Include="CK.DB.Actor.ActorEMail" Version="31.0.1-0.configurator.0.ci.7" />
+    <PackageReference Include="CK.DB.UserInvitation" Version="4.0.1-0.configurator.0.ci.5" />
+    <PackageReference Include="CK.DB.Workspace" Version="18.0.1-0.configurator.0.ci.5" />
+    <PackageReference Include="CK.DB.Zone" Version="31.0.1-0.configurator.0.ci.8" />
+    <PackageReference Include="CK.DB.Globalization" Version="3.0.1-0.configurator.0.ci.7" />
     <PackageReference Include="CK.Globalization.Engine" Version="4.0.1-0.configurator.0.ci.8" />
 
     <!-- Data access + transactions. -->
@@ -32,13 +32,13 @@
     <!-- Engine-side assemblies required at setup time (Cris command model + Fluid mail templates). -->
     <PackageReference Include="CK.Cris.Engine" Version="3.0.1-0.configurator.0.ci.9" />
     <!-- The AuthCenter (the "UserInvitation" option): the engines of an AuthCenter application. -->
-    <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.1-0.configurator.0.ci.9" />
+    <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.1-0.configurator.0.ci.10" />
     <PackageReference Include="CK.Template.Fluid.Engine" Version="3.0.1-0.configurator.0.ci.4" />
 
     <!-- Test harness. -->
-    <PackageReference Include="CK.DB.Tests.NUnit" Version="37.0.1-0.configurator.0.ci.12" />
+    <PackageReference Include="CK.DB.Tests.NUnit" Version="37.0.1-0.configurator.0.ci.13" />
     <PackageReference Include="CK.Testing.Nunit" Version="18.0.0" />
-    <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.1-0.configurator.0.ci.12" />
+    <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.1-0.configurator.0.ci.13" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
     <PackageReference Include="NUnit3TestAdapter" Version="6.3.1" />
   </ItemGroup>
