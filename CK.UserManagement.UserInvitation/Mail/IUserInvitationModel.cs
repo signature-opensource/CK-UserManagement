@@ -8,7 +8,7 @@ namespace CK.UserManagement.UserInvitation.Mail;
 /// <c>Res/Templates/UserInvitation.{Subject|Body}.{culture}.liquid</c>.
 /// </summary>
 [FluidTemplate( "UserInvitation" )]
-public interface IUserInvitationModel : IPoco
+public partial interface IUserInvitationModel : IPoco
 {
     /// <summary>
     /// The URL (without trailing slash) of the default client application of the issuing party: <c>https://acme.com</c>.

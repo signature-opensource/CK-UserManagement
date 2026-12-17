@@ -13,7 +13,7 @@ namespace CK.IO.UserManagement;
 /// the actor.
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandWorkspaceUserTarget : ICommandWorkspaceAdmin
+public partial interface ICommandWorkspaceUserTarget : ICommandWorkspaceAdmin
 {
     /// <summary>
     /// Gets or sets the user on which the command acts.

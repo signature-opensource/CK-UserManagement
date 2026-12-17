@@ -11,6 +11,6 @@ namespace CK.IO.Admin;
 /// workspace).
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandWorkspaceAdmin : ICommandWorkspace, ICommandAuthNormal
+public partial interface ICommandWorkspaceAdmin : ICommandWorkspace, ICommandAuthNormal
 {
 }

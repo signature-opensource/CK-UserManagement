@@ -3,6 +3,6 @@ using CK.IO.Admin;
 
 namespace CK.IO.UserManagement;
 
-public interface IGetWorkspacePendingInvitationsQCommand : ICommand<List<IPendingInvitation>>, ICommandCurrentCulture, ICommandWorkspaceAdmin
+public partial interface IGetWorkspacePendingInvitationsQCommand : ICommand<List<IPendingInvitation>>, ICommandCurrentCulture, ICommandWorkspaceAdmin
 {
 }

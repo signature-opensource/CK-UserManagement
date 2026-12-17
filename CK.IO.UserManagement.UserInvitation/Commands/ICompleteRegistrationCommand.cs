@@ -7,7 +7,7 @@ namespace CK.IO.UserManagement;
 /// Completes the registration of an invited user. The user's e-mail is the address the invitation was sent to: it is
 /// not part of this command (it could only repeat it, or contradict it).
 /// </summary>
-public interface ICompleteRegistrationCommand : ICommand<SimpleUserMessage>, ICommandCurrentCulture
+public partial interface ICompleteRegistrationCommand : ICommand<SimpleUserMessage>, ICommandCurrentCulture
 {
     public string FirstName { get; set; }
     public string LastName { get; set; }

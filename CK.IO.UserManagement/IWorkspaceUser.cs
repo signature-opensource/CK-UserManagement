@@ -3,7 +3,7 @@ using CK.IO.UserProfile.Workspace;
 
 namespace CK.IO.UserManagement;
 
-public interface IWorkspaceUser : IPoco
+public partial interface IWorkspaceUser : IPoco
 {
     public int UserId { get; set; }
     public string UserName { get; set; }

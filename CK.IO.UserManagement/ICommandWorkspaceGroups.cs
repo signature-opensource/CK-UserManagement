@@ -8,7 +8,7 @@ namespace CK.IO.UserManagement;
 /// refuses the command when a group is not the current workspace or a group of the current workspace.
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandWorkspaceGroups : ICommandWorkspaceAdmin
+public partial interface ICommandWorkspaceGroups : ICommandWorkspaceAdmin
 {
     /// <summary>
     /// Gets or sets the identifiers of the groups.

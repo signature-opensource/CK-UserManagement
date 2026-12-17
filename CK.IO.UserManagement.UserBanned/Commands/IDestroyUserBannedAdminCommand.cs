@@ -19,7 +19,7 @@ namespace CK.IO.UserManagement;
 /// <see cref="ICommandWorkspaceAdmin"/> carries the culture.
 /// </para>
 /// </summary>
-public interface IDestroyUserBannedAdminCommand : IDestroyUserBannedCommand, ICommandCurrentCulture, ICommandWorkspaceUserTarget
+public partial interface IDestroyUserBannedAdminCommand : IDestroyUserBannedCommand, ICommandCurrentCulture, ICommandWorkspaceUserTarget
 {
     /// <summary>
     /// Gets or sets the user. The base command and <see cref="ICommandWorkspaceUserTarget"/> both define
