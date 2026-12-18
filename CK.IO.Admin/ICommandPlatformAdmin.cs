@@ -10,6 +10,6 @@ namespace CK.IO.Admin;
 /// only checks the caller is a platform administrator.
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandPlatformAdmin : ICommandPart, ICommandAuthNormal
+public partial interface ICommandPlatformAdmin : ICommandPart, ICommandAuthNormal
 {
 }

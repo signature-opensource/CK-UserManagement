@@ -9,7 +9,7 @@ namespace CK.IO.UserManagement;
 /// platform administrator.
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandWorkspaceInvitations : ICommandWorkspaceAdmin
+public partial interface ICommandWorkspaceInvitations : ICommandWorkspaceAdmin
 {
     /// <summary>
     /// Gets or sets the invitations. Each invitation is identified by its <see cref="IPendingInvitation.Email"/>.

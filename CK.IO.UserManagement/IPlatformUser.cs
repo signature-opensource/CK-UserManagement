@@ -2,7 +2,7 @@ using CK.Core;
 
 namespace CK.IO.UserManagement;
 
-public interface IPlatformUser : IPoco
+public partial interface IPlatformUser : IPoco
 {
     public int UserId { get; set; }
     public string UserName { get; set; }

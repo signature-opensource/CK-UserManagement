@@ -12,7 +12,7 @@ namespace CK.IO.UserManagement.UserBanned;
 /// current date. An empty list denotes a user that has never been banned.
 /// </para>
 /// </summary>
-public interface IWorkspaceUser : CK.IO.UserManagement.IWorkspaceUser
+public partial interface IWorkspaceUser : CK.IO.UserManagement.IWorkspaceUser
 {
     public IList<IUserBan> Bans { get; }
 }

@@ -1,7 +1,7 @@
 using CK.Core;
 
 namespace CK.IO.UserManagement;
-public interface IPendingInvitation : IPoco
+public partial interface IPendingInvitation : IPoco
 {
     public string Email { get; set; }
     /// <summary>

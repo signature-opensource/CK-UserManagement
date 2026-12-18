@@ -9,6 +9,6 @@ namespace CK.IO.UserManagement;
 /// SafeAdministrator (112) or more on one of its workspaces: only a platform administrator can do it.
 /// </summary>
 [CKTypeDefiner]
-public interface ICommandWorkspaceUserAccount : ICommandWorkspaceUserTarget
+public partial interface ICommandWorkspaceUserAccount : ICommandWorkspaceUserTarget
 {
 }

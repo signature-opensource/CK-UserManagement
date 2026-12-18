@@ -13,7 +13,7 @@ namespace CK.Mail.SharedLayout;
 /// <see cref="MailBrandingFeatureDriver"/>). Empty values are acceptable: the layout degrades gracefully (no logo
 /// image, neutral colors, blank footer).
 /// </remarks>
-public interface IMailBranding : IPoco
+public partial interface IMailBranding : IPoco
 {
     /// <summary>
     /// URL of the logo image displayed in the header.

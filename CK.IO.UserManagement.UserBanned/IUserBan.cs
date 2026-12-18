@@ -7,7 +7,7 @@ namespace CK.IO.UserManagement.UserBanned;
 /// banishments at once, discriminated by <see cref="KeyReason"/> (the table primary key is
 /// <c>(UserId, KeyReason)</c>).
 /// </summary>
-public interface IUserBan : IPoco
+public partial interface IUserBan : IPoco
 {
     /// <summary>
     /// Gets or sets the reason of the banishment. It is the discriminator of the banishment: bans set by
