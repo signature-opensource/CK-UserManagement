@@ -10,8 +10,8 @@
          No explicit EmbeddedResource entry needed. -->
 
     <ItemGroup>
-        <PackageReference Include="CK.AppIdentity" Version="4.0.1-0.immutable-poco.0.ci.8" />
-        <PackageReference Include="CK.Template.Fluid" Version="3.0.1-0.immutable-poco.0.ci.6" />
+        <PackageReference Include="CK.AppIdentity" Version="4.0.1--ci.10" />
+        <PackageReference Include="CK.Template.Fluid" Version="3.0.1--ci.8" />
     </ItemGroup>
 
 </Project>
