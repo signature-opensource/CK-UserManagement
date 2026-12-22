@@ -11,8 +11,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.IO.Globalization" Version="3.0.1" />
-        <PackageReference Include="CK.IO.UserProfile.Workspace" Version="18.0.1" />
+        <PackageReference Include="CK.IO.Globalization" Version="3.0.2-0.configurator.0.ci.2" />
+        <PackageReference Include="CK.IO.UserProfile.Workspace" Version="18.0.2-0.configurator.0.ci.2" />
     </ItemGroup>
 
     <ItemGroup>
