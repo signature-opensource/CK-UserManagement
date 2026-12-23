@@ -7,8 +7,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="CK.IO.Globalization" Version="3.0.2-0.configurator.0.ci.10" />
-      <PackageReference Include="CK.IO.UserProfile.Workspace" Version="18.0.2-0.configurator.0.ci.10" />
+      <PackageReference Include="CK.IO.Globalization" Version="3.0.2-0.configurator" />
+      <PackageReference Include="CK.IO.UserProfile.Workspace" Version="18.0.2-0.configurator" />
     </ItemGroup>
 
     <ItemGroup>
