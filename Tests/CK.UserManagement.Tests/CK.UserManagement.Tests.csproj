@@ -18,11 +18,11 @@
     <PackageReference Include="CK.DB.Workspace" Version="18.0.2-0.configurator.1" />
     <PackageReference Include="CK.DB.Zone" Version="31.0.2-0.configurator.1" />
     <PackageReference Include="CK.DB.Globalization" Version="3.0.2-0.configurator.1" />
-     <PackageReference Include="CK.Globalization.Engine" Version="4.0.2-0.configurator" />
+     <PackageReference Include="CK.Globalization.Engine" Version="4.0.2-0.configurator.1" />
 
     <!-- Data access + transactions. -->
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator" />
-    <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.2-0.configurator" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.1" />
+    <PackageReference Include="CK.SqlServer.Transaction" Version="15.0.2-0.configurator.1" />
 
     <!-- Engine-side assemblies required at setup time (Cris command model). -->
     <PackageReference Include="CK.Cris.Engine" Version="3.0.2-0.configurator.1" />
