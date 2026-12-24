@@ -16,6 +16,7 @@ namespace CK.Mail.SharedLayout;
 /// }
 /// </code>
 /// </summary>
+[ConfigurationModel]
 public sealed class MailBrandingConfiguration : IConfigurationModel
 {
     /// <summary>

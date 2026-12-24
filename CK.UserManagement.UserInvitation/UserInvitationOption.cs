@@ -43,6 +43,7 @@ public sealed class UserInvitationOption : IPartyComponentOption<LocalAuthCenter
 /// <summary>
 /// The configuration of the <see cref="UserInvitationOption"/>.
 /// </summary>
+[ConfigurationModel]
 public sealed class UserInvitationOptionConfiguration : IConfigurationModel
 {
     /// <summary>
